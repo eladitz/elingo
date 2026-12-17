@@ -7,7 +7,7 @@ The form on the left, the same pages translated into your language on the right.
 
 <p align="center">
   <a href="https://github.com/eladitz/elingo/releases/latest/download/Elingo.dmg"><b>Download for Mac</b></a> ·
-  <a href="https://ai.itzkin.com/elingo.html">Website</a> ·
+  <a href="https://ai.itzkin.com/elingo">Website</a> ·
   <a href="https://ko-fi.com/eladitzkin">Support on Ko-fi ☕</a>
 </p>
 

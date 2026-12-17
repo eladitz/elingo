@@ -105,7 +105,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         open(urls)
     }
 
-    @objc func website(_ sender: Any?) { NSWorkspace.shared.open(URL(string: "https://ai.itzkin.com/elingo.html")!) }
+    @objc func website(_ sender: Any?) { NSWorkspace.shared.open(URL(string: "https://ai.itzkin.com/elingo")!) }
     @objc func donate(_ sender: Any?) { NSWorkspace.shared.open(Donation.page) }
     @objc func checkForUpdates(_ sender: Any?) { Task { await Updater.check(manual: true) } }
     @objc func zoomIn(_ sender: Any?) { Workspace.current?.model?.zoom(by: 1.25) }
